@@ -2,3 +2,5 @@
 - main에서 작업 1
 - main에서 작업 2
 - main에서 작업 3
+- main에서 작업 4
+- pay 기능 구현
