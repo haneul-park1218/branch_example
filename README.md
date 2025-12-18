@@ -1,4 +1,4 @@
-# Branc Practic
-main 1
-main 2
-main 3
+# 브랜치 연습
+- main에서 작업 1
+- main에서 작업 2
+- main에서 작업 3
